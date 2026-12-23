@@ -24,12 +24,13 @@
 #### Инициализация БД: при первом запуске таблицы создаются из SQL-скрипта.
 
 ## Модель данных (ER-диаграмма)(4)
-![ER-диаграмма](docs/images/er.png)
+<img width="1600" height="960" alt="image" src="https://github.com/user-attachments/assets/5b80f175-e791-4478-b4d5-31b9fc72b716" />
+
 
 
 
 ## Макеты интерфейса (5)
-![Макет интерфейса](docs/images/ui.png)
+<img width="1600" height="960" alt="image" src="https://github.com/user-attachments/assets/89047736-5160-43c7-99eb-a34e04d5c815" />
 
 
 
